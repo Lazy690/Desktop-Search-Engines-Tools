@@ -3,3 +3,5 @@ ecommerce_data
 insert.py
 upper.py
 tempCodeRunnerFile.py
+config
+__pycache__
